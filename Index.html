@@ -7,52 +7,200 @@
     <title>Jersey Mikes Sheets</title>
 </head>
 <body>
-    <!--
-        Jersey Mike's logo, Subs, Chips, Drinks tickets online + bread guidelines 
-    -->
     <header>
         <img class="jmLogo" src="./Sources/JMLOGO.svg" alt="Jersey_Mike's_Logo.webp">
         <h1 class="main_title">Chips, Drinks, and Sub tickets</h1>
         <h2 class="madebyme">Made by Bomba</h2>
     </header>
-    <body>
-        <div class="Info">
-            <img class="Notepad_Picture Chips_Pic" src="./Sources/Chips.png" alt="Notepad.png">
-            <img class="Notepad_Picture Subs_Pic" src="./Sources/Subs.png" alt="Notepad.png">
-            <div class="InfoText">
-                <h1 class="Note_Taking">For all your note-taking needs</h1>
-                <p class="Note_Taking_Text">An easy to use webpage for our in-store tokens</p>
-                <h2 class="Fingertips">At the tip of your fingertips</h2>  
-            </div>    
+    <div class="Info">
+        <img hidden class="Notepad_Picture Chips_Pic" src="./Sources/Chips.png" alt="Notepad.png">
+        <img hidden class="Notepad_Picture Subs_Pic" src="./Sources/Subs.png" alt="Notepad.png">
+        <div class="InfoText">
+            <h1 class="Note_Taking">For all your note-taking needs</h1>
+            <p class="Note_Taking_Text">An easy to use webpage for our in-store tokens</p>
+            <h2 class="Fingertips">At the tip of your fingertips</h2>  
+        </div>    
+    </div>
+    <div class="The_Forms">
+        <h1 class="The_Forms_Title">Forms</h1>
+        <select class="Form_Select" id="Form_Select">
+            <option value="Subs">Subs</option>
+            <option value="Drinks">Drinks</option>
+            <option value="Desserts">Desserts</option>
+            <option value="Chips">Chips</option>
+        </select>
+        <div class="Form_Info">
+            <div class="Subs Form_Section">
+                <div class="Subs_Header">
+                    <div class="Subs_Header_Identity">
+                        <label class="Form_Item">
+                            Sub#: <input class="Form_Input" type="number" min="0">
+                        </label>
+                        <label class="Form_Item">
+                            Size: <input class="Form_Input" type="text">
+                        </label>
+                    </div>
+                    <div class="Bread_Options">
+                        <button type="button">Wheat</button>
+                        <button type="button">White</button>
+                        <button type="button">Rosemary</button>
+                        <button type="button">Wrap</button>
+                    </div>
+                </div>
+                <label class="Form_Item Subs_Header_Extra_Info">
+                    Special: <input class="Form_Input" type="text">
+                </label>
+                <div>
+                    <label class="Form_Item">Meat: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">Cheese: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">Green Peps: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">Pickle: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">Onions: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">Ban peps: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">Lettuce: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">Jalapeno: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">Tomato: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">Mushrooms: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">Sweet peps: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">Bacon: <input class="Form_Input" type="text"></label>
+                </div>
+                <div>
+                    <label class="Form_Item">Oil: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">Vinegar: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">Oregano: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">Salt: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">Black pepper: <input class="Form_Input" type="text"></label>
+                </div>
+                <div>
+                    <label class="Form_Item">Mayo: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">HNY Mustard: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">CH Mayo: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">YEL Mustard: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">CPR: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">DJ Mustard: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">Ranch: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">Ketchup: <input class="Form_Input" type="text"></label>
+                    <label class="Form_Item">Hotsauce: <input class="Form_Input" type="text"></label>
+                </div>
+                <div>
+                    <label class="Form_Item">Order Status:</label>
+
+                    <select name="Order_Status">
+                        <option value="Here">Here</option>
+                        <option value="TOGO">TOGO</option>
+                        <option value="Online">Online</option>
+                    </select>
+
+                    <label class="Form_Item">
+                        Name: <input class="Form_Input" type="text">
+                    </label>
+                </div>
+            </div>
+            <div class="Drinks Form_Basic Form_Section" hidden>
+                <div>
+                    <label class="Form_Item">Pepsi: <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Pepsi(D): <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Pepsi(Z): <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Pepsi(C): <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">MTN Dew: <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">MTN Dew(D): <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">MTN Dew(Z): <input class="Form_Input" type="number" min="0"></label>
+                </div>
+                <p class="Tall_Bars"></p>
+                <div>
+                    <label class="Form_Item">Gatorade(R): <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Gatorade(G): <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Gatorade(B): <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Gatorade(O): <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Gatorade(F): <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Starry: <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Sunkist: <input class="Form_Input" type="number" min="0"></label>
+                </div>
+                <p class="Tall_Bars"></p>
+                <div>
+                    <label class="Form_Item">Celsius: <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Celsius(P): <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Celsius(T): <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Stub(RB): <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Stub(VN): <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Stub(CH): <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Aquafina: <input class="Form_Input" type="number" min="0"></label>
+                </div>
+            </div>
+            <div class="Desserts Form_Basic Form_Section" hidden>
+                <div>
+                    <label class="Form_Item">Cookie: <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Cookie(3P): <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Cookie(MN): <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Brownie: <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Snickerdoodle: <input class="Form_Input" type="number" min="0"></label>
+                </div>
+                <p class="Tall_Bars"></p>
+                <div>
+                    <label class="Form_Item">Cups(L): <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Cups(R): <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Cups(K): <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Tubs: <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Other: <input class="Form_Input" type="number" min="0"></label>
+                </div>
+            </div>
+            <div class="Chips Form_Basic Form_Section" hidden>
+                <div>
+                    <label class="Form_Item">Lays GarH: <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Lays Classic: <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Lays SCO: <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Lays Baked: <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Lays AD: <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Lays BBQ: <input class="Form_Input" type="number" min="0"></label>
+                </div>
+                <p class="Tall_Bars"></p>
+                <div>
+                    <label class="Form_Item">MV's Dill: <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">MV's Jalap: <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">MV's SSVin: <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">MV's SS: <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">MV's BBQ: <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Cheetos: <input class="Form_Input" type="number" min="0"></label>
+                </div>
+                <p class="Tall_Bars"></p>
+                <div>
+                    <label class="Form_Item">Sunchips Original: <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Sunchips Chedda: <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Sunchips Salsa: <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Doritos Nacho: <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Doritos Ranch: <input class="Form_Input" type="number" min="0"></label>
+                    <label class="Form_Item">Fritos: <input class="Form_Input" type="number" min="0"></label>
+                </div>
+            </div>
         </div>
-        <div class="The_Forms">
-            <h1 class="The_Forms_Title">Forms</h1>
-            <div class="Drinks Snacks">
-                <h2>Drinks</h2>
-                <div class="drinkBoxes snackBoxes">
-                    
-                </div>
-            </div>
-            <div class = "Chips Snacks">
-                <h2>Chips</h2>
-                <div class="chipBoxes snackBoxes">
-
-                </div>
-            </div>
-            <div class = "Subs">
-                <h2>Subs</h2>
-                <div class="subBoxes">
-                    <div class="broad"></div>
-                    <di class="toppings"></div>
-                </div>
-            </div>
-            <div class = "Deserts">
-
-            </div> 
-        </div>   
-    </body>
+    </div>
 <footer>
-    <h2>Created by Bomba</h2>
+    <img src="./Sources/JMLOGO_White.svg" alt="">
+    <div class="footsie">
+        <p data-v-b9121f6c=""><small data-v-b9121f6c="" class="mt-12 block text-xs">"Jersey Mike’s Subs," "Jersey Mike’s," and "Mike’s Way" are registered trademarks of A Sub Above, LLC.</small></p>
+        <p data-v-b9121f6c=""><small data-v-b9121f6c="" class="block text-xs">"Lay's" is a registered trademark of Frito-Lay North America, Inc. "Pepsi" is a registered trademark of PepsiCo, Inc.</small></p>
+        <p data-v-b9121f6c=""><small data-v-b9121f6c="" class="block text-xs">Patents 6,384,850, 6,871,325, 6,982,733 and 8,146,077</small></p>
+        <h2>Created by Bomba</h2>
+    </div>
 </footer>
+    <script>
+        const formSelect = document.getElementById("Form_Select");
+        const formSections = document.querySelectorAll(".Form_Section");
+        formSelect.addEventListener("change", function () {
+            const selectedCategory = this.value;
+            formSections.forEach(section => {
+                section.hidden = !section.classList.contains(selectedCategory);
+            });
+        });
+        const breadButtons = document.querySelectorAll(".Bread_Options button");
+        breadButtons.forEach(button => {
+            button.addEventListener("click", function () {
+                breadButtons.forEach(btn => {
+                    btn.classList.remove("Selected_Bread");
+                });
+                this.classList.add("Selected_Bread");
+            });
+        });
+    </script>
 </body>
 </html>

@@ -27,12 +27,10 @@ body {
     overflow-x: hidden;
 }
 
-/*  TOP SECTION */
-
 header {
     width: 100%;
-    height: 1.75%;
-    background-color: rgb(26 54 93 / var(--tw-bg-opacity, 1));
+    height: 20%;
+    background-color: rgb(26 54 93/var(--tw-bg-opacity,1));
     display: flex;
     justify-content: space-between;
 }
@@ -45,12 +43,12 @@ header {
 }
 
 .main_title {
-    margin-left: 25.5%;
+    margin-left: 20.5%;
     align-self: center;
     margin-top: 0.75%;
     margin-bottom: 0.75%;
     color: #ffff;
-    font-size: 35px;
+    font-size: 55px;
     font-family: 'Block Berthold BQ Regular', sans-serif;
 }
 
@@ -68,7 +66,7 @@ header {
   font-size: 25px;
   text-align: center;
   font-family: 'Inter', sans-serif;
-  align-self: center;
+  align-self: flex-start;
 }
 
 .Info {
@@ -76,37 +74,42 @@ header {
     overflow: visible;
     overflow-clip-margin: 10%;
     width: 100%;
-    background-image: url(./Sources/background.DO3I_5FQ.svg);
-    background-repeat: repeat;
-    background-size: 150px 150px;
     z-index: -2;
     position: relative;
+    justify-content: flex-end;
+    background-image: url(./Sources/BGINFO.jpg);
+    background-size: 100% 100%;
 }
 
 .InfoText {
     font-family: 'Block Berthold BQ Regular', sans-serif;
-    margin-left: 25%;
-    width: 100%;
     z-index: 1;
+    width: 100%;
+    align-items: flex-end;
+    text-align: right;
 }
 
 .Note_Taking {
     font-size: 40px;
-    color: rgb(18 54 97 / var(--tw-text-opacity, 1));
+    color: #ffff;
     font-weight: 1000;
     font-family: 'Passion', sans-serif;
-    background-color: #ffffff;
+    background-color: rgb(18 54 97 / var(--tw-text-opacity, 1));
+    margin-top: 0;
+    border-radius: 0 0 0 9999px;
+    text-indent: 3%;
+    height: 40px;
 }
 
 .Note_Taking_Text {
     font-size: 25px;
     font-family: 'Inter', sans-serif;
     color: white;
-    background-color: rgb(18 54 97 / var(--tw-text-opacity, 1));
+    background-color: rgb(28 36 43);
     margin-left: 25%;
     padding: 1%;
     padding-right: 1%;
-    margin-top: 10%;
+    margin-top: 15%;
 }
 
 .Fingertips {
@@ -114,11 +117,14 @@ header {
     color: rgb(18 54 97 / var(--tw-text-opacity, 1));
     font-weight: 1000;
     font-family: 'Passion', sans-serif;
-    background-color: #ffffff;
     margin-left: 50%;
     padding: 1% 0% 0 1%;
-    margin-top: 10%;
+    margin-top: 15%;
     margin-bottom: 0;
+    background-image: url(./Sources/background.DO3I_5FQ.svg);
+    background-repeat: repeat;
+    background-size: 150px 150px;
+    border-radius: 9999px 0 0 0;
 }
 
 .Notepad_Picture {
@@ -131,29 +137,288 @@ header {
     width: 52%;
     transform: translateY(-10%);
     rotate: 15deg;
-    margin-left: 40%;
+    margin-left: 45%;
 }
 
 .Chips_Pic {
     margin-left: 1%;
-    transform: translateY(-14%);
+    transform: translateY(-20%);
     width: 89%;
     rotate: -5deg;
 }
 
+
 .The_Forms {
     width: 100%;
-    height: 100%;
+
+    background-image: url("./Sources/background.DO3I_5FQ.svg");
+    background-repeat: repeat;
+    background-size: 10%;
+
+    display: flex;
+    flex-direction: column;
     align-items: center;
-    background-color: white;
+    padding-bottom: 4.5%;
+    box-sizing: border-box;
 }
 
 .The_Forms_Title {
-    width: 100%;
-    padding-bottom: 15%;
-    margin-top: 0;
+    width: 25%;
+    padding-bottom: 1.5%;
+    margin: 2% 0;
+
     text-align: center;
-    padding-top: 2%;
     font-family: 'Block Berthold BQ Regular', sans-serif;
-    
+
+    border-bottom: 2px solid black;
+}
+
+.Form_Select {
+    width: 25%;
+    padding: 1%;
+
+    margin-bottom: 3%;
+
+    text-align: center;
+    font-size: 120%;
+    font-weight: 600;
+
+    border: 2px solid #222;
+    border-radius: 8px;
+
+    background-color: white;
+    cursor: pointer;
+}
+
+.Form_Info {
+    width: 60%;
+    height: fit-content;
+
+    padding: 3%;
+    box-sizing: border-box;
+
+    background-color: white;
+    border-radius: 1%;
+
+    box-shadow: 0 0.5% 1.5% rgba(0, 0, 0, 0.12);
+}
+
+.Form_Basic {
+    width: 100%;
+    gap: 2%;
+}
+
+.Drinks,
+.Desserts,
+.Chips {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+         /*style="padding-right: 2%; border-right: 2px solid #000;"*/
+
+.Subs {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2%;
+}
+
+.Form_Basic > div {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1%;
+}
+
+.Form_Item {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 3%;
+    margin-bottom: 8%;
+
+    font-size: 85%;
+    font-weight: 900;
+}
+
+.Form_Input {
+    width: 35%;
+    padding: 5% 3%;
+
+    box-sizing: border-box;
+
+    border: none;
+    border-bottom: 1px solid #000000;
+
+    background-color: #ffff;
+
+    font-size: 90%;
+    text-align: center;
+
+    outline: none;
+    transition: 0.2s;
+}
+
+.Form_Input:focus {
+    border-color: #2474c6;
+    background-color: white;
+    box-shadow: 0 0 5px rgba(36, 116, 198, 0.3);
+}
+
+.Subs_Header {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.Subs_Header_Identity {
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+}
+
+.Bread_Options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3%;
+    width: 60%;
+    align-self: flex-end;
+}
+
+.Subs_Header_Extra_Info {
+    width: 100%;
+}
+
+.Bread_Options button {
+    flex: 1 1 40%;
+
+    padding: 8% 3%;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+    background-color: #f5f5f5;
+
+    font-size: 75%;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.Bread_Options button:hover,
+.Bread_Options button:focus {
+    background-color: #e2eaf5;
+    border-color: #2474c6;
+}
+
+.Subs select {
+    width: 100%;
+    padding: 5%;
+
+    margin-bottom: 8%;
+
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+    background-color: white;
+}
+
+.Form_Section[hidden] {
+    display: none !important;
+}
+
+/*@media (max-width: 1000px) {
+    .Form_Info {
+        width: 95%;
+    }
+
+    .Subs {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .Form_Item {
+        font-size: 80%;
+    }
+}*/
+
+/*@media (max-width: 650px) {
+    .Form_Select {
+        width: 50%;
+    }
+
+    .Subs {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .Drinks,
+    .Chips {
+        flex-wrap: wrap;
+        gap: 5%;
+    }
+
+    .Desserts {
+        gap: 1%;
+        flex-wrap: wrap;
+    }
+
+    .Drinks > div,
+    .Desserts > div,
+    .Chips > div {
+        flex: 1 1 40%;
+    }
+}*/
+
+@media (max-width: 400px) {
+    .Subs {
+        grid-template-columns: 1fr;
+    }
+
+    .Form_Info {
+        padding: 5%;
+    }
+}
+
+
+.Bread_Options button.Selected_Bread {
+    background-color: #2474c6;
+    color: white;
+    border-color: #2474c6;
+}
+
+
+.Tall_Bars {
+    height: stretch;
+    border: 1px solid #000; 
+    margin: 0;
+}
+
+
+footer {
+    background-color: #1c242b;
+    width: 100%;
+    height: 25%;
+    padding: 5%;
+    color: #ffff;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    gap: 10%;
+    text-align: center;
+
+    p{
+        margin: 0;
+    }
+    h1 {
+        margin: 0;
+    }
+    img {
+        width: 20%;
+    }
 }
