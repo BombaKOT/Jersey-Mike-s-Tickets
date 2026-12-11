@@ -19,6 +19,25 @@
   font-style: normal;
 }
 
+@keyframes jiggle {
+  0%, 100% {
+    scale: 1;
+  }
+  50% {
+    scale: 1.04;
+  }
+  
+}
+
+@keyframes rotation {
+    0%{
+        rotate: 0deg;
+    }
+    100%{
+        rotate: 360deg;
+    }
+}
+
 body {
     margin: 0;
     padding: 0;
@@ -37,9 +56,16 @@ header {
 
 .jmLogo {
     position: absolute;
-    width: 11%;
-    margin-left: 7.5%;
-    margin-top: 1%;
+    width: 10%;
+    margin-left: 5.5%;
+    margin-top: 0.7%;
+}
+
+.ASubAbove {
+    position: absolute;
+    width: 70%;
+    margin-left: 40%;
+    margin-top: 6%;
 }
 
 .main_title {
@@ -48,25 +74,25 @@ header {
     margin-top: 0.75%;
     margin-bottom: 0.75%;
     color: #ffff;
-    font-size: 55px;
+    font-size: 30px;
     font-family: 'Block Berthold BQ Regular', sans-serif;
 }
 
 .madebyme {
-  color: #ffffff;
-  background-color: rgb(238 0 12 / var(--tw-bg-opacity, 1));
-  margin-top: 0;
-  margin-right: -1%;
-  margin-bottom: 0;
-  padding-left: 1.5%;
-  padding-right: 1.5%;
-  padding-top: 0.3%;
-  height: 0.3%;
-  border-radius: 9999px;
-  font-size: 25px;
-  text-align: center;
-  font-family: 'Inter', sans-serif;
-  align-self: flex-start;
+    color: #ffffff;
+    background-color: rgb(238 0 12 / var(--tw-bg-opacity, 1));
+    margin-top: 0;
+    /* margin-right: -1%; */
+    /* margin-bottom: 0; */
+    padding-left: 2%;
+    padding-right: 0.5%;
+    padding-top: 0.3%;
+    height: 0.3%;
+    border-radius: 0 0 0 9999px;
+    font-size: 20px;
+    text-align: right;
+    font-family: 'Inter', sans-serif;
+    /* align-self: flex-start;*/
 }
 
 .Info {
@@ -75,10 +101,11 @@ header {
     overflow-clip-margin: 10%;
     width: 100%;
     z-index: -2;
-    position: relative;
-    justify-content: flex-end;
-    background-image: url(./Sources/BGINFO.jpg);
-    background-size: 100% 100%;
+    background-image: url("./Sources/background.DO3I_5FQ.svg");
+    background-repeat: repeat;
+    background-size: 10%;
+    /*background-image: url(./Sources/BGINFO.jpg);
+    background-size: auto auto;*/
 }
 
 .InfoText {
@@ -87,6 +114,21 @@ header {
     width: 100%;
     align-items: flex-end;
     text-align: right;
+    
+}
+
+.Inter-Main {
+    /*background-image: url(./Sources/ASubAbove.png);*/
+    background-repeat:no-repeat;
+    background-position-x: 110%;
+    background-position-y: 30%;
+    background-size: 50%;
+}
+
+.main {
+    background-image: url("./Sources/background.DO3I_5FQ.svg");
+    background-repeat: repeat;
+    background-size: 10%;
 }
 
 .Note_Taking {
@@ -94,22 +136,26 @@ header {
     color: #ffff;
     font-weight: 1000;
     font-family: 'Passion', sans-serif;
-    background-color: rgb(18 54 97 / var(--tw-text-opacity, 1));
+    background-color: rgb(28 36 43);
     margin-top: 0;
     border-radius: 0 0 0 9999px;
-    text-indent: 3%;
-    height: 40px;
+    padding-left: 2%;
+    width: fit-content;
+    margin-left: auto;
 }
 
 .Note_Taking_Text {
     font-size: 25px;
     font-family: 'Inter', sans-serif;
     color: white;
-    background-color: rgb(28 36 43);
+    background-color: rgb(18 54 97 / var(--tw-text-opacity, 1));
     margin-left: 25%;
-    padding: 1%;
+    padding: 1% 0 1% 1.5%;
+    border-radius: 9999px 0 0 9999px;
     padding-right: 1%;
-    margin-top: 15%;
+    margin: 7.5% 0;
+    width: fit-content;
+    margin-left: auto;
 }
 
 .Fingertips {
@@ -117,60 +163,78 @@ header {
     color: rgb(18 54 97 / var(--tw-text-opacity, 1));
     font-weight: 1000;
     font-family: 'Passion', sans-serif;
-    margin-left: 50%;
-    padding: 1% 0% 0 1%;
-    margin-top: 15%;
+    width: fit-content;
+    margin-left: auto;
+    padding: 1% 0% 25% 2%;
     margin-bottom: 0;
-    background-image: url(./Sources/background.DO3I_5FQ.svg);
+    /*background-image: url(./Sources/background.DO3I_5FQ.svg);
     background-repeat: repeat;
-    background-size: 150px 150px;
+    background-size: 150px 150px;*/
     border-radius: 9999px 0 0 0;
 }
 
 .Notepad_Picture {
     position: absolute;
     z-index: -1;
-    margin-bottom: 0;
 }
 
+
+
 .Subs_Pic {
-    width: 52%;
-    transform: translateY(-10%);
-    rotate: 15deg;
-    margin-left: 45%;
+    width: 25%;
+    transform: translateY(10%);
+    rotate: -9deg;
+    margin: 5% 0 0 11%;
+    animation: jiggle 2s linear 0s infinite;
 }
 
 .Chips_Pic {
-    margin-left: 1%;
-    transform: translateY(-20%);
-    width: 89%;
-    rotate: -5deg;
+    transform: translateY(-5%);
+    width: 43%;
+    rotate: 5deg;
+    margin: 9% 0 0 10%;
+    animation: jiggle 2s linear 0s infinite;
 }
+
+.Rotating_Subs {
+    width: 70%;
+    /*transform: translateY(-25%);*/
+    align-self:baseline;
+    margin-left: -9%;
+    animation: rotation 8s linear 0s infinite;
+}
+
+
 
 
 .The_Forms {
     width: 100%;
 
-    background-image: url("./Sources/background.DO3I_5FQ.svg");
+    /*background-image: url("./Sources/background.DO3I_5FQ.svg");
     background-repeat: repeat;
     background-size: 10%;
+
+    border: #000000 solid 5px;*/
 
     display: flex;
     flex-direction: column;
     align-items: center;
     padding-bottom: 4.5%;
     box-sizing: border-box;
+    /*background-color: #1F355E;*/
 }
 
 .The_Forms_Title {
     width: 25%;
     padding-bottom: 1.5%;
     margin: 2% 0;
+    padding-top: 2%;
 
     text-align: center;
     font-family: 'Block Berthold BQ Regular', sans-serif;
 
-    border-bottom: 2px solid black;
+    border-bottom: 2px solid gray;
+    color: #1F355E;
 }
 
 .Form_Select {
@@ -275,7 +339,9 @@ header {
     display: flex;
     flex-direction: row;
     width: 100%;
+    justify-content: space-between;
 }
+
 
 .Subs_Header_Identity {
     display: flex;
@@ -292,13 +358,13 @@ header {
 }
 
 .Subs_Header_Extra_Info {
-    width: 100%;
+    justify-content: start;
 }
 
 .Bread_Options button {
     flex: 1 1 40%;
 
-    padding: 8% 3%;
+    padding: 3% 1%;
 
     border: 1px solid #ccc;
     border-radius: 6px;
