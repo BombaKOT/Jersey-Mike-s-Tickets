@@ -309,7 +309,7 @@ footer {
 
 }
 
-@media (max-width: 5000px) {
+@media only screen and (min-width: 1000px) {
     
     header {
         height: 20%;
@@ -331,29 +331,29 @@ footer {
         margin-left: 20.5%;
         margin-top: 0.75%;
         margin-bottom: 0.75%;
-        font-size: 30px;
+        font-size: 300%;
     }
     
     .madebyme {
         padding: 0.3% 0.5% 0 2%;
         height: 0.3%;
-        font-size: 20px;
+        font-size: 150%;
     }
     
     .Note_Taking {
-        font-size: 40px;
+        font-size: 250%;
         padding-left: 2%;
     }
     
     .Note_Taking_Text {
-        font-size: 25px;
+        font-size: 157.5%;
         padding: 1% 1% 1% 1.5%;
         margin: 7.5% 0 7.5% auto;
     }
     
     .Fingertips {
-        font-size: 40px;
-        padding: 1% 0% 25% 2%;
+        font-size: 250%;
+        padding: 1% 1% 25% 2%;
     }
     
     .Subs_Pic {
@@ -381,7 +381,7 @@ footer {
         width: 25%;
         margin: 2% 0;
         padding: 2% 0 1.5% 0;
-        font-size: 45px;
+        font-size: 350%;
     }
     
     .Form_Select {
@@ -450,3 +450,154 @@ footer {
         }
     }
 }
+
+@media only screen and (max-width: 1000px) {
+    
+    header {
+        height: 15%;
+    }
+    
+    .jmLogo {
+        width: 17%;
+        margin-left: 3%;
+        align-self: center;
+        rotate: 8deg;
+    }
+    
+    .ASubAbove {
+        width: 70%;
+        margin-left: 40%;
+        margin-top: 10%;
+    }
+    
+    .main_title {
+        margin-left: 23.5%;
+        margin-top: 0.75%;
+        margin-bottom: 0.75%;
+        font-size: 150%;
+    }
+    
+    .madebyme {
+        padding: 0.3% 0.5% 0 2%;
+        height: 0.3%;
+        font-size: 90%;
+    }
+    
+    .Note_Taking {
+        font-size: 100%;
+        padding-left: 3%;
+    }
+    
+    .Note_Taking_Text {
+        font-size: 65.5%;
+        padding: 1% 1% 1% 1.5%;
+        margin: 7.5% 0 7.5% auto;
+    }
+    
+    .Fingertips {
+        font-size: 100%;
+        padding: 1% 1% 25% 2%;
+    }
+    
+    .Subs_Pic {
+        width: 30%;
+        transform: translateY(66%);
+        margin: 0;
+    }
+    
+    .Chips_Pic {
+        transform: translateY(51%);
+        width: 48%;
+        margin-left: 10%;
+    }
+    
+    .Rotating_Subs {
+        width: 70%;
+        margin-left: -9%;
+        margin-top: 18%;
+    }
+    
+    .The_Forms {
+        padding-bottom: 4.5%;
+    }
+    
+    .The_Forms_Title {
+        width: 40%;
+        padding: 2% 0 1.5% 0;
+        margin: 16% 0 2% 0;
+        font-size: 200%;
+    }
+    
+    .Form_Select {
+        width: 40%;
+        padding: 1%;
+        margin-bottom: 3%;
+        font-size: 120%;
+    }
+    
+    .Form_Info {
+        width: 90%;
+        padding: 3%;
+    }
+    
+    .Form_Basic {
+        width: 100%;
+        justify-content: space-between;
+        gap: 2%;
+    }
+    
+    .Subs {
+        gap: 2%;
+    }
+    
+    .Form_Basic > div {
+        gap: 1%;
+    }
+    
+    .Form_Item {
+        gap: 3%;
+        margin-bottom: 8%;
+        font-size: 85%;
+    }
+    
+    .Form_Input {
+        width: 35%;
+        padding: 5% 3%;
+        font-size: 90%;
+    }
+      
+    .Subs_Header_Identity {
+        width: 30%;
+    }
+    
+    .Bread_Options {
+        gap: 3%;
+        width: 60%;
+    }
+    
+    .Bread_Options button {
+        flex: 1 1 40%;
+        padding: 3% 1%;
+        font-size: 75%;
+    }
+    
+    .Subs select {
+        padding: 5%;
+        margin-bottom: 8%;
+    }
+       
+    footer {
+        height: 25%;
+        padding: 5%;
+        gap: 10%;
+    
+        img {
+            width: 20%;
+        }
+
+        p {
+            font-size: 10%;
+        }
+    }
+}
+
