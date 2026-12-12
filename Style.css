@@ -78,7 +78,6 @@ header {
 
 .Info {
     display: flex;
-    overflow: visible;
     overflow-clip-margin: 10%;
     width: 100%;
     z-index: -2;
@@ -293,7 +292,7 @@ header {
 
 footer {
     background-color: #1c242b;
-    width: 100%;
+    width: 90%;
     color: #ffff;
     font-family: 'Inter', sans-serif;
     display: flex;
@@ -501,12 +500,11 @@ footer {
     
     .Subs_Pic {
         width: 30%;
-        transform: translateY(66%);
-        margin: 0;
+        margin: 23% 0 0 5%;
     }
     
     .Chips_Pic {
-        transform: translateY(51%);
+        margin-top: 28%;
         width: 48%;
         margin-left: 10%;
     }
