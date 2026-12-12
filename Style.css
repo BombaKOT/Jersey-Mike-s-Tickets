@@ -48,7 +48,6 @@ body {
 
 header {
     width: 100%;
-    height: 20%;
     background-color: rgb(26 54 93/var(--tw-bg-opacity,1));
     display: flex;
     justify-content: space-between;
@@ -56,25 +55,15 @@ header {
 
 .jmLogo {
     position: absolute;
-    width: 10%;
-    margin-left: 5.5%;
-    margin-top: 0.7%;
 }
 
 .ASubAbove {
     position: absolute;
-    width: 70%;
-    margin-left: 40%;
-    margin-top: 6%;
 }
 
 .main_title {
-    margin-left: 20.5%;
     align-self: center;
-    margin-top: 0.75%;
-    margin-bottom: 0.75%;
     color: #ffff;
-    font-size: 30px;
     font-family: 'Block Berthold BQ Regular', sans-serif;
 }
 
@@ -82,17 +71,9 @@ header {
     color: #ffffff;
     background-color: rgb(238 0 12 / var(--tw-bg-opacity, 1));
     margin-top: 0;
-    /* margin-right: -1%; */
-    /* margin-bottom: 0; */
-    padding-left: 2%;
-    padding-right: 0.5%;
-    padding-top: 0.3%;
-    height: 0.3%;
     border-radius: 0 0 0 9999px;
-    font-size: 20px;
     text-align: right;
     font-family: 'Inter', sans-serif;
-    /* align-self: flex-start;*/
 }
 
 .Info {
@@ -104,8 +85,6 @@ header {
     background-image: url("./Sources/background.DO3I_5FQ.svg");
     background-repeat: repeat;
     background-size: 10%;
-    /*background-image: url(./Sources/BGINFO.jpg);
-    background-size: auto auto;*/
 }
 
 .InfoText {
@@ -113,16 +92,7 @@ header {
     z-index: 1;
     width: 100%;
     align-items: flex-end;
-    text-align: right;
-    
-}
-
-.Inter-Main {
-    /*background-image: url(./Sources/ASubAbove.png);*/
-    background-repeat:no-repeat;
-    background-position-x: 110%;
-    background-position-y: 30%;
-    background-size: 50%;
+    text-align: right;  
 }
 
 .main {
@@ -132,44 +102,32 @@ header {
 }
 
 .Note_Taking {
-    font-size: 40px;
     color: #ffff;
     font-weight: 1000;
     font-family: 'Passion', sans-serif;
     background-color: rgb(28 36 43);
     margin-top: 0;
     border-radius: 0 0 0 9999px;
-    padding-left: 2%;
     width: fit-content;
     margin-left: auto;
 }
 
 .Note_Taking_Text {
-    font-size: 25px;
     font-family: 'Inter', sans-serif;
     color: white;
     background-color: rgb(18 54 97 / var(--tw-text-opacity, 1));
-    margin-left: 25%;
-    padding: 1% 0 1% 1.5%;
     border-radius: 9999px 0 0 9999px;
-    padding-right: 1%;
-    margin: 7.5% 0;
     width: fit-content;
     margin-left: auto;
 }
 
 .Fingertips {
-    font-size: 40px;
     color: rgb(18 54 97 / var(--tw-text-opacity, 1));
     font-weight: 1000;
     font-family: 'Passion', sans-serif;
     width: fit-content;
     margin-left: auto;
-    padding: 1% 0% 25% 2%;
     margin-bottom: 0;
-    /*background-image: url(./Sources/background.DO3I_5FQ.svg);
-    background-repeat: repeat;
-    background-size: 150px 150px;*/
     border-radius: 9999px 0 0 0;
 }
 
@@ -178,98 +136,55 @@ header {
     z-index: -1;
 }
 
-
-
 .Subs_Pic {
-    width: 25%;
-    transform: translateY(10%);
     rotate: -9deg;
-    margin: 5% 0 0 11%;
     animation: jiggle 2s linear 0s infinite;
 }
 
 .Chips_Pic {
-    transform: translateY(-5%);
-    width: 43%;
     rotate: 5deg;
-    margin: 9% 0 0 10%;
     animation: jiggle 2s linear 0s infinite;
 }
 
 .Rotating_Subs {
-    width: 70%;
-    /*transform: translateY(-25%);*/
     align-self:baseline;
-    margin-left: -9%;
     animation: rotation 8s linear 0s infinite;
 }
 
-
-
-
 .The_Forms {
     width: 100%;
-
-    /*background-image: url("./Sources/background.DO3I_5FQ.svg");
-    background-repeat: repeat;
-    background-size: 10%;
-
-    border: #000000 solid 5px;*/
-
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding-bottom: 4.5%;
     box-sizing: border-box;
-    /*background-color: #1F355E;*/
 }
 
 .The_Forms_Title {
-    width: 25%;
-    padding-bottom: 1.5%;
-    margin: 2% 0;
-    padding-top: 2%;
-
     text-align: center;
     font-family: 'Block Berthold BQ Regular', sans-serif;
-
     border-bottom: 2px solid gray;
     color: #1F355E;
 }
 
 .Form_Select {
-    width: 25%;
-    padding: 1%;
-
-    margin-bottom: 3%;
-
     text-align: center;
-    font-size: 120%;
     font-weight: 600;
-
     border: 2px solid #222;
     border-radius: 8px;
-
     background-color: white;
     cursor: pointer;
 }
 
 .Form_Info {
-    width: 60%;
     height: fit-content;
-
-    padding: 3%;
     box-sizing: border-box;
-
     background-color: white;
     border-radius: 1%;
-
     box-shadow: 0 0.5% 1.5% rgba(0, 0, 0, 0.12);
 }
 
 .Form_Basic {
     width: 100%;
-    gap: 2%;
 }
 
 .Drinks,
@@ -281,50 +196,31 @@ header {
     align-items: flex-start;
 }
 
-         /*style="padding-right: 2%; border-right: 2px solid #000;"*/
-
 .Subs {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 2%;
 }
 
 .Form_Basic > div {
-    min-width: 0;
     display: flex;
     flex-direction: column;
-    gap: 1%;
 }
 
 .Form_Item {
     width: 100%;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
-
-    gap: 3%;
-    margin-bottom: 8%;
-
-    font-size: 85%;
     font-weight: 900;
 }
 
 .Form_Input {
-    width: 35%;
-    padding: 5% 3%;
-
     box-sizing: border-box;
-
     border: none;
     border-bottom: 1px solid #000000;
-
     background-color: #ffff;
-
-    font-size: 90%;
     text-align: center;
-
     outline: none;
     transition: 0.2s;
 }
@@ -335,25 +231,14 @@ header {
     box-shadow: 0 0 5px rgba(36, 116, 198, 0.3);
 }
 
-.Subs_Header {
-    display: flex;
-    flex-direction: row;
-    width: 100%;
-    justify-content: space-between;
-}
-
-
 .Subs_Header_Identity {
     display: flex;
     flex-direction: column;
-    width: 30%;
 }
 
 .Bread_Options {
     display: flex;
     flex-wrap: wrap;
-    gap: 3%;
-    width: 60%;
     align-self: flex-end;
 }
 
@@ -362,18 +247,10 @@ header {
 }
 
 .Bread_Options button {
-    flex: 1 1 40%;
-
-    padding: 3% 1%;
-
     border: 1px solid #ccc;
     border-radius: 6px;
-
     background-color: #f5f5f5;
-
-    font-size: 75%;
     font-weight: 600;
-
     cursor: pointer;
     transition: 0.2s;
 }
@@ -386,71 +263,21 @@ header {
 
 .Subs select {
     width: 100%;
-    padding: 5%;
-
-    margin-bottom: 8%;
-
     border: 1px solid #ccc;
     border-radius: 5px;
-
     background-color: white;
+}
+
+.Subs_Header {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
 }
 
 .Form_Section[hidden] {
     display: none !important;
 }
-
-/*@media (max-width: 1000px) {
-    .Form_Info {
-        width: 95%;
-    }
-
-    .Subs {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-
-    .Form_Item {
-        font-size: 80%;
-    }
-}*/
-
-/*@media (max-width: 650px) {
-    .Form_Select {
-        width: 50%;
-    }
-
-    .Subs {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .Drinks,
-    .Chips {
-        flex-wrap: wrap;
-        gap: 5%;
-    }
-
-    .Desserts {
-        gap: 1%;
-        flex-wrap: wrap;
-    }
-
-    .Drinks > div,
-    .Desserts > div,
-    .Chips > div {
-        flex: 1 1 40%;
-    }
-}*/
-
-@media (max-width: 400px) {
-    .Subs {
-        grid-template-columns: 1fr;
-    }
-
-    .Form_Info {
-        padding: 5%;
-    }
-}
-
 
 .Bread_Options button.Selected_Bread {
     background-color: #2474c6;
@@ -458,24 +285,19 @@ header {
     border-color: #2474c6;
 }
 
-
 .Tall_Bars {
     height: stretch;
     border: 1px solid #000; 
     margin: 0;
 }
 
-
 footer {
     background-color: #1c242b;
     width: 100%;
-    height: 25%;
-    padding: 5%;
     color: #ffff;
     font-family: 'Inter', sans-serif;
     display: flex;
     justify-content: center;
-    gap: 10%;
     text-align: center;
 
     p{
@@ -484,7 +306,147 @@ footer {
     h1 {
         margin: 0;
     }
-    img {
-        width: 20%;
+
+}
+
+@media (max-width: 5000px) {
+    
+    header {
+        height: 20%;
+    }
+    
+    .jmLogo {
+        width: 10%;
+        margin-left: 5.5%;
+        margin-top: 0.7%;
+    }
+    
+    .ASubAbove {
+        width: 70%;
+        margin-left: 40%;
+        margin-top: 6%;
+    }
+    
+    .main_title {
+        margin-left: 20.5%;
+        margin-top: 0.75%;
+        margin-bottom: 0.75%;
+        font-size: 30px;
+    }
+    
+    .madebyme {
+        padding: 0.3% 0.5% 0 2%;
+        height: 0.3%;
+        font-size: 20px;
+    }
+    
+    .Note_Taking {
+        font-size: 40px;
+        padding-left: 2%;
+    }
+    
+    .Note_Taking_Text {
+        font-size: 25px;
+        padding: 1% 1% 1% 1.5%;
+        margin: 7.5% 0 7.5% auto;
+    }
+    
+    .Fingertips {
+        font-size: 40px;
+        padding: 1% 0% 25% 2%;
+    }
+    
+    .Subs_Pic {
+        width: 25%;
+        transform: translateY(10%);
+        margin: 5% 0 0 11%;
+    }
+    
+    .Chips_Pic {
+        transform: translateY(-5%);
+        width: 43%;
+        margin: 9% 0 0 10%;
+    }
+    
+    .Rotating_Subs {
+        width: 70%;
+        margin-left: -9%;
+    }
+    
+    .The_Forms {
+        padding-bottom: 4.5%;
+    }
+    
+    .The_Forms_Title {
+        width: 25%;
+        margin: 2% 0;
+        padding: 2% 0 1.5% 0;
+        font-size: 45px;
+    }
+    
+    .Form_Select {
+        width: 25%;
+        padding: 1%;
+        margin-bottom: 3%;
+        font-size: 120%;
+    }
+    
+    .Form_Info {
+        width: 60%;
+        padding: 3%;
+    }
+    
+    .Form_Basic {
+        width: 100%;
+    }
+    
+    .Subs {
+        gap: 2%;
+    }
+    
+    .Form_Basic > div {
+        gap: 1%;
+    }
+    
+    .Form_Item {
+        gap: 3%;
+        margin-bottom: 8%;
+        font-size: 85%;
+    }
+    
+    .Form_Input {
+        width: 35%;
+        padding: 5% 3%;
+        font-size: 90%;
+    }
+      
+    .Subs_Header_Identity {
+        width: 30%;
+    }
+    
+    .Bread_Options {
+        gap: 3%;
+        width: 60%;
+    }
+    
+    .Bread_Options button {
+        flex: 1 1 40%;
+        padding: 3% 1%;
+        font-size: 75%;
+    }
+    
+    .Subs select {
+        padding: 5%;
+        margin-bottom: 8%;
+    }
+       
+    footer {
+        height: 25%;
+        padding: 5%;
+        gap: 10%;
+    
+        img {
+            width: 20%;
+        }
     }
 }
