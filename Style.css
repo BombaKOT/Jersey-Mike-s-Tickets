@@ -145,6 +145,14 @@ header {
     animation: jiggle 2s linear 0s infinite;
 }
 
+.Order_Address {
+    display: flex; 
+    justify-content: space-between; 
+    gap: 10%; 
+    margin-top: 5%; 
+    padding-bottom: 5%;
+}
+
 .Rotating_Subs {
     align-self:baseline;
     animation: rotation 8s linear 0s infinite;
@@ -235,7 +243,7 @@ header {
     flex-direction: column;
 }
 
-.Bread_Options {
+.Options {
     display: flex;
     flex-wrap: wrap;
     align-self: flex-end;
@@ -243,21 +251,6 @@ header {
 
 .Subs_Header_Extra_Info {
     justify-content: start;
-}
-
-.Bread_Options button {
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    background-color: #f5f5f5;
-    font-weight: 600;
-    cursor: pointer;
-    transition: 0.2s;
-}
-
-.Bread_Options button:hover,
-.Bread_Options button:focus {
-    background-color: #e2eaf5;
-    border-color: #2474c6;
 }
 
 .Subs select {
@@ -276,12 +269,6 @@ header {
 
 .Form_Section[hidden] {
     display: none !important;
-}
-
-.Bread_Options button.Selected_Bread {
-    background-color: #2474c6;
-    color: white;
-    border-color: #2474c6;
 }
 
 .Tall_Bars {
@@ -308,7 +295,13 @@ footer {
 
 }
 
-@media only screen and (min-width: 1000px) {
+/*
+    Above is the default rules that should be applied across all devices
+    Bellow is specific values for wide screened and phones (padding,
+    widths, etc)
+*/
+
+@media only screen and (min-width: 800px) {
     
     header {
         height: 20%;
@@ -389,6 +382,10 @@ footer {
         margin-bottom: 3%;
         font-size: 120%;
     }
+
+    .Subs_Header {
+        gap: 25%;
+    }
     
     .Form_Info {
         width: 60%;
@@ -423,15 +420,9 @@ footer {
         width: 30%;
     }
     
-    .Bread_Options {
+    .Options {
         gap: 3%;
         width: 60%;
-    }
-    
-    .Bread_Options button {
-        flex: 1 1 40%;
-        padding: 3% 1%;
-        font-size: 75%;
     }
     
     .Subs select {
@@ -448,9 +439,14 @@ footer {
             width: 20%;
         }
     }
+
+    .Order_Address { 
+        width: 48%;
+    }
+
 }
 
-@media only screen and (max-width: 1000px) {
+@media only screen and (max-width: 800px) {
     
     header {
         height: 15%;
@@ -564,19 +560,17 @@ footer {
         font-size: 90%;
     }
       
+    .Subs_Header {
+        gap: 25%;
+    }
+
     .Subs_Header_Identity {
         width: 30%;
     }
     
-    .Bread_Options {
+    .Options {
         gap: 3%;
         width: 60%;
-    }
-    
-    .Bread_Options button {
-        flex: 1 1 40%;
-        padding: 3% 1%;
-        font-size: 75%;
     }
     
     .Subs select {
@@ -597,5 +591,10 @@ footer {
             font-size: 10%;
         }
     }
+
+    .Order_Address { 
+        width: 90%;
+    }
+
 }
 

@@ -54,16 +54,22 @@
                                         Size: <input class="Form_Input" type="text">
                                     </label>
                                 </div>
-                                <div class="Bread_Options">
-                                    <button type="button">Wheat</button>
-                                    <button type="button">White</button>
-                                    <button type="button">Rosemary</button>
-                                    <button type="button">Wrap</button>
-                                    <button type="button">Bowl</button>
+                                <div>
+                                    <div class="Options">
+                                        <label for=""><input type="checkbox" value="Wheat">Wheat</label>
+                                        <label for=""><input type="checkbox" value="White">White</label>
+                                        <label for=""><input type="checkbox" value="Rosemary">Rosemary</label>
+                                        <label for=""><input type="checkbox" value="Wrap">Wrap</label>
+                                        <label for=""><input type="checkbox" value="Bowl">Bowl</label>
+                                    </div>
+                                    <div class="Options">
+                                        <label for=""><input type="checkbox" value="ATW">ATW</label>
+                                        <label for=""><input type="checkbox" value="Plain">Plain</label>
+                                    </div>
                                 </div>
                             </div>
                             <label class="Form_Item Subs_Header_Extra_Info">
-                                Special: <input class="Form_Input" type="text" >
+                                Special: <input style="width: stretch;" class="Form_Input" type="text" >
                             </label>
                         </div>
                         <div style="display: flex; justify-content: space-between; gap: 10%; margin-top: 5%; border-bottom: 2px solid #000000; padding-bottom: 5%;">
@@ -112,18 +118,21 @@
                                 <label class="Form_Item">Hotsauce: <input class="Form_Input" type="text"></label>
                             </div>   
                         </div>
-                        <div style="display: flex; justify-content: space-between; gap: 10%; margin-top: 5%; padding-bottom: 5%;">
-                            <label class="Form_Item">Order Status:</label>
-        
-                            <select name="Order_Status">
-                                <option value="Here">Here</option>
-                                <option value="TOGO">TOGO</option>
-                                <option value="Online">Online</option>
-                            </select>
-        
+                        <div class="Order_Address">
                             <label class="Form_Item">
-                                Name: <input class="Form_Input" type="text">
+                                Order Status:
+                                <select name="Order_Status">
+                                    <option value="Here">Here</option>
+                                    <option value="TOGO">TOGO</option>
+                                    <option value="Online">Online</option>
+                                </select>
                             </label>
+                            
+                            <div>
+                                <label class="Form_Item">
+                                    Name: <input style="width: stretch;" class="Form_Input" type="text">
+                                </label>
+                            </div>
                         </div>
                     </div>
                     <div class="Drinks Form_Basic Form_Section" hidden>
@@ -218,19 +227,11 @@
     <script>
         const formSelect = document.getElementById("Form_Select");
         const formSections = document.querySelectorAll(".Form_Section");
+        
         formSelect.addEventListener("change", function () {
             const selectedCategory = this.value;
             formSections.forEach(section => {
                 section.hidden = !section.classList.contains(selectedCategory);
-            });
-        });
-        const breadButtons = document.querySelectorAll(".Bread_Options button");
-        breadButtons.forEach(button => {
-            button.addEventListener("click", function () {
-                breadButtons.forEach(btn => {
-                    btn.classList.remove("Selected_Bread");
-                });
-                this.classList.add("Selected_Bread");
             });
         });
     </script>
